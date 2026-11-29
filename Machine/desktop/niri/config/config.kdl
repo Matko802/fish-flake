@@ -59,6 +59,7 @@ layout {
         urgent-color "#ff0000ff"
     }
     struts {}
+    background-color "transparent"
 }
 
 prefer-no-csd
@@ -107,6 +108,10 @@ window-rule {
     open-floating true
     default-column-width { fixed 900; }
     default-window-height { fixed 800; }
+}
+layer-rule {
+    match namespace="^quickshell-wallpaper$"
+    place-within-backdrop true
 }
 binds {
     Mod+Return { spawn "kitty"; }
