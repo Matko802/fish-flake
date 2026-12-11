@@ -131,11 +131,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797005180,
-        "narHash": "sha256-+Xq4SPpVLuJVD5/8ZRL1aY8hauSKTKUfpFib0OToFvQ=",
+        "lastModified": 1797006343,
+        "narHash": "sha256-MixfXJuoLG8xiTMCAeLhXVhuWO289SyWoWRG45VLSZ0=",
         "owner": "Matko802",
         "repo": "freecode",
-        "rev": "18f94f8b72c2af1b810eb43e3ac12ee4774a46e9",
+        "rev": "a4decac486288d1f85d0ee804fc3ec05ec26a6c3",
         "type": "github"
       },
       "original": {
