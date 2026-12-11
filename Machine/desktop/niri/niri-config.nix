@@ -1,10 +1,4 @@
 { config, lib, pkgs, ... }: {
-  options.custom.waylandScale = lib.mkOption {
-    type = lib.types.float;
-    default = 1.2;
-    description = "Wayland output scale, used by XWayland/Compose apps that cannot detect niri";
-  };
-
   config = {
     programs.niri.enable = true;
 

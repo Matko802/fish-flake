@@ -3,7 +3,7 @@
   options.custom.fontName = lib.mkOption {
     type = lib.types.str;
     default = "DepartureMono Nerd Font";
-    description = "System font — change via `custom.fontName` in your host config, no hardcode needed";
+    description = "System font";
   };
 
   config = {

@@ -1,6 +1,7 @@
 include optional=true "/home/matko/.config/sharkshell/niri/borders.kdl"
 include optional=true "/home/matko/.config/sharkshell/niri/transparency.kdl"
 include optional=true "/home/matko/.config/sharkshell/niri/blur.kdl"
+include optional=true "/home/matko/.config/sharkshell/niri/corners.kdl"
 
 input {
     disable-power-key-handling
@@ -70,7 +71,7 @@ gestures {
     }
 }
 
-spawn-at-startup "quickshell"
+spawn-at-startup "sharkshell"
 spawn-at-startup "gsr-ui" "launch-hide-announce"
 spawn-at-startup "sh" "-c" "wl-paste --type text --watch cliphist store"
 spawn-at-startup "sh" "-c" "wl-paste --type image --watch cliphist store"

@@ -17,7 +17,6 @@
     ./helix/helix-config.nix
     ./nautilus/nautilus-config.nix
     ./desktop/niri/niri-config.nix
-    ./sharkshell/sharkshell.nix
     ./desktop/theme/gtk/gtk-config.nix
     ./desktop/theme/qtengine/qtengine-config.nix
     ./virtualization/kvm/kvm-config.nix
@@ -26,6 +25,10 @@
     ./mchose/mchose-config.nix
     ./udev/udev-config.nix
   ];
+
+  services.sharkshell = {
+    enable = true;
+  };
 
   networking.hostName = "fishy";
 
@@ -53,11 +56,7 @@
   programs.gamemode.enable = true;
   programs.gamescope.enable = true;
 
-  programs.localsend = {
-      enable = true;
-      openFirewall = true;
-    };
-
+  programs.kdeconnect.enable = true;
   services.udisks2.enable = true;
   services.fwupd.enable = true;
   services.upower.enable = true;
@@ -162,6 +161,7 @@
     shell = pkgs.fish;
     extraGroups = [ "networkmanager" "wheel" "i2c" ];
     packages = with pkgs; [
+      supertuxkart
       audacity
       qbittorrent
       telegram-desktop
@@ -197,7 +197,7 @@
       rootapp
       g3m
       metrolist-kmp-flake
-      onlyoffice-desktopeditors
+      libreoffice
       itch
       element-desktop
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -207,7 +207,6 @@
 
   # Allow packages that are not free
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.problems.handlers."gtk+".broken = "ignore";
   nixpkgs.config.permittedInsecurePackages = [
     "ventoy-1.1.18"
   ];
@@ -216,6 +215,8 @@
 
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
+    opencode-manager
+    bun
     dotnet-sdk_8
     mangojuice
     mangohud
@@ -225,6 +226,10 @@
     python3
     clang-tools
     vesktop
+    (discord.override {
+        withOpenASAR = true;
+        withVencord = true;
+      })
     usbutils
     p7zip
     appimage-run

@@ -17,7 +17,6 @@
     ../Machine/helix/helix-config.nix
     ../Machine/nautilus/nautilus-config.nix
     ../Machine/desktop/niri/niri-config.nix
-    ../Machine/sharkshell/sharkshell.nix
     ../Machine/desktop/theme/gtk/gtk-config.nix
     ../Machine/desktop/theme/qtengine/qtengine-config.nix
     ../Machine/virtualization/kvm/kvm-config.nix
@@ -26,6 +25,11 @@
     ../Machine/mchose/mchose-config.nix
     ../Machine/udev/udev-config.nix
   ];
+
+  services.sharkshell = {
+    enable = true;
+    fontName = config.custom.fontName;
+  };
 
   networking.hostName = "fishy";
 

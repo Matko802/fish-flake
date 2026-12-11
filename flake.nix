@@ -57,7 +57,7 @@
     };
     sharkshell = {
       url = "github:Matko802/sharkshell";
-      flake = false;
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     proton-cachyos = {
       url = "github:Daaboulex/proton-cachyos-nix";
@@ -73,6 +73,10 @@
     };
     nix-cachyos-kernel = {
       url = "github:xddxdd/nix-cachyos-kernel/release";
+    };
+    opencode-manager = {
+      url = "github:Matko802/opencode-flake";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
   };
@@ -94,16 +98,15 @@
       rootapp,
       g3m,
       jefetch,
-      sharkshell,
       proton-cachyos,
       mchose-hub,
       metrolist-kmp-flake,
       nix-cachyos-kernel,
+      opencode-manager,
       ...
     }@inputs:
     let
       system = "x86_64-linux";
-      opencodeManager = nixpkgs-unstable.legacyPackages.x86_64-linux.callPackage ./opencode/package.nix { };
       sharkvisOverlay = sharkvis.overlays.default;
       sharkScrpOverlay = shark-scrp.overlays.default;
       lmmsFlakeOverlay = lmms-flake.overlays.default;
@@ -115,8 +118,10 @@
       jefetchOverlay = jefetch.overlays.default;
       protonCachyosOverlay = proton-cachyos.overlays.default;
       metrolistKmpFlakeOverlay = metrolist-kmp-flake.overlays.default;
+      opencodeManagerOverlay = opencode-manager.overlays.default;
 
       sharedModules = [
+        inputs.sharkshell.nixosModules.default
         ({ ... }: {
           nix.settings = {
             max-jobs = "auto";
@@ -125,10 +130,11 @@
             auto-optimise-store = true;
             keep-outputs = true;
             keep-derivations = true;
-            extra-substituters = [ "https://cache.lantian.pub/lantian" "https://cache.xinux.uz" ];
+            extra-substituters = [
+              "https://cache.lantian.pub/lantian"
+            ];
             extra-trusted-public-keys = [
               "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
-              "cache.xinux.uz:BXCrtqejFjWzWEB9YuGB7X2MV4ttBur1N8BkwQRdH+0="
             ];
           };
 
@@ -145,12 +151,12 @@
             jefetchOverlay
             protonCachyosOverlay
             metrolistKmpFlakeOverlay
+            opencodeManagerOverlay
             nix-cachyos-kernel.overlays.pinned
           ];
 
           environment.systemPackages = [
             inputs.mocktail.packages.x86_64-linux.default
-            opencodeManager
           ];
         })
       ];
@@ -167,7 +173,7 @@
       nixosConfigurations.machine1 = mkHost ./Machine/machine-config.nix;
       nixosConfigurations.machine2 = mkHost ./Machine2/machine-config.nix;
       packages.x86_64-linux.sharkvis = inputs.sharkvis.packages.x86_64-linux.default;
-      packages.x86_64-linux.sharkshell = (nixpkgs-unstable.legacyPackages.x86_64-linux.callPackage "${sharkshell}/packaging.nix" { }).sharkshell;
+      packages.x86_64-linux.sharkshell = inputs.sharkshell.packages.x86_64-linux.default;
       packages.x86_64-linux.mocktail = inputs.mocktail.packages.x86_64-linux.default;
       packages.x86_64-linux.zen-browser = inputs.zen-browser.packages.x86_64-linux.default;
       packages.x86_64-linux.shark-scrp = inputs.shark-scrp.packages.x86_64-linux.default;
@@ -178,10 +184,7 @@
       packages.x86_64-linux.rootapp = inputs.rootapp.packages.x86_64-linux.default;
       packages.x86_64-linux.g3m = inputs.g3m.packages.x86_64-linux.default;
       packages.x86_64-linux.jefetch = inputs.jefetch.packages.x86_64-linux.default;
-      packages.x86_64-linux.metrolist-kmp-flake = inputs.metrolist-kmp-flake.packages.x86_64-linux.default.override {
-        systemFont = self.nixosConfigurations.machine1.config.custom.fontName;
-        waylandScale = builtins.toJSON self.nixosConfigurations.machine1.config.custom.waylandScale;
-      };
-      packages.x86_64-linux.opencode-manager = opencodeManager;
+      packages.x86_64-linux.metrolist-kmp-flake = inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
+      packages.x86_64-linux.opencode-manager = inputs.opencode-manager.packages.x86_64-linux.default;
     };
 }
