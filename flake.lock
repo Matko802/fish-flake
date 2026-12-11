@@ -124,6 +124,26 @@
         "type": "github"
       }
     },
+    "freecode": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797005180,
+        "narHash": "sha256-+Xq4SPpVLuJVD5/8ZRL1aY8hauSKTKUfpFib0OToFvQ=",
+        "owner": "Matko802",
+        "repo": "freecode",
+        "rev": "18f94f8b72c2af1b810eb43e3ac12ee4774a46e9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Matko802",
+        "repo": "freecode",
+        "type": "github"
+      }
+    },
     "g3m": {
       "inputs": {
         "nixpkgs": [
@@ -434,26 +454,6 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
       }
     },
-    "opencode-manager": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796927684,
-        "narHash": "sha256-f1U+gdm+WZ+jKH942BOQ+FxxNPNQ0jFbuAzW3qSplhE=",
-        "owner": "Matko802",
-        "repo": "opencode-flake",
-        "rev": "4a4e93ed6f47cd39990072828ea12981f4967244",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Matko802",
-        "repo": "opencode-flake",
-        "type": "github"
-      }
-    },
     "pandora-launcher": {
       "inputs": {
         "nixpkgs": [
@@ -520,6 +520,7 @@
     "root": {
       "inputs": {
         "anker-launcher": "anker-launcher",
+        "freecode": "freecode",
         "g3m": "g3m",
         "helium-flake": "helium-flake",
         "jefetch": "jefetch",
@@ -529,7 +530,6 @@
         "mocktail": "mocktail",
         "nix-cachyos-kernel": "nix-cachyos-kernel",
         "nixpkgs-unstable": "nixpkgs-unstable",
-        "opencode-manager": "opencode-manager",
         "pandora-launcher": "pandora-launcher",
         "proton-cachyos": "proton-cachyos",
         "qtengine": "qtengine",
@@ -608,11 +608,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796964449,
-        "narHash": "sha256-Y6thGW13Iu2H0OpegtqPpwUDj6ulsJmEIGNxuMFZtro=",
+        "lastModified": 1797005098,
+        "narHash": "sha256-dPoxAc0woEHVpDDbPo8HZlAf4lDKk+vV6EzlAFNk+KU=",
         "owner": "Matko802",
         "repo": "sharkshell",
-        "rev": "9aabdb78c19bd2640f638ff18ae78f22982861a9",
+        "rev": "fd34e889d33c69c918c6fcb398ad4a7fb3d99c76",
         "type": "github"
       },
       "original": {

@@ -215,7 +215,7 @@
 
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
-    opencode-manager
+    freecode
     bun
     dotnet-sdk_8
     mangojuice
