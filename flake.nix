@@ -134,54 +134,59 @@
 
       sharedModules = [
         inputs.sharkshell.nixosModules.default
-        ({ ... }: {
-          nix.settings = {
-            max-jobs = "auto";
-            cores = 0;
-            http-connections = 50;
-            auto-optimise-store = true;
-            keep-outputs = true;
-            keep-derivations = true;
-            extra-substituters = [
-              "https://cache.lantian.pub/lantian"
-            ];
-            extra-trusted-public-keys = [
-              "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
-            ];
-          };
+        (
+          { config, pkgs, ... }:
+          {
+            nix.settings = {
+              max-jobs = "auto";
+              cores = 0;
+              http-connections = 50;
+              auto-optimise-store = true;
+              keep-outputs = true;
+              keep-derivations = true;
+              extra-substituters = [
+                "https://cache.lantian.pub/lantian"
+              ];
+              extra-trusted-public-keys = [
+                "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
+              ];
+            };
 
-          nixpkgs.overlays = [
-            helium-flake.overlays.default
-            sharkvisOverlay
-            sharkScrpOverlay
-            lmmsFlakeOverlay
-            ankerLauncherOverlay
-            pandoraLauncherOverlay
-            rootappOverlay
-            g3mOverlay
-            ruwaOverlay
-            jefetchOverlay
-            protonCachyosOverlay
-            metrolistKmpFlakeOverlay
-            horizonLauncherOverlay
-            lynxShareOverlay
-            larpcodeOverlay
-            nix-cachyos-kernel.overlays.pinned
-          ];
+            nixpkgs.overlays = [
+              helium-flake.overlays.default
+              sharkvisOverlay
+              sharkScrpOverlay
+              lmmsFlakeOverlay
+              ankerLauncherOverlay
+              pandoraLauncherOverlay
+              rootappOverlay
+              g3mOverlay
+              ruwaOverlay
+              jefetchOverlay
+              protonCachyosOverlay
+              metrolistKmpFlakeOverlay
+              horizonLauncherOverlay
+              lynxShareOverlay
+              larpcodeOverlay
+              nix-cachyos-kernel.overlays.pinned
+            ];
 
-          environment.systemPackages = [
-            inputs.mocktail.packages.x86_64-linux.default
-          ];
-        })
+            environment.systemPackages = [
+              inputs.mocktail.packages.x86_64-linux.default
+            ];
+          }
+        )
       ];
 
-      mkHost = machineModule: nixpkgs-unstable.lib.nixosSystem {
-        inherit system;
-        specialArgs = {
-          inherit inputs;
+      mkHost =
+        machineModule:
+        nixpkgs-unstable.lib.nixosSystem {
+          inherit system;
+          specialArgs = {
+            inherit inputs;
+          };
+          modules = sharedModules ++ [ machineModule ];
         };
-        modules = sharedModules ++ [ machineModule ];
-      };
     in
     {
       nixosConfigurations.machine1 = mkHost ./Machine/machine-config.nix;
@@ -198,8 +203,10 @@
       packages.x86_64-linux.rootapp = inputs.rootapp.packages.x86_64-linux.default;
       packages.x86_64-linux.g3m = inputs.g3m.packages.x86_64-linux.default;
       packages.x86_64-linux.jefetch = inputs.jefetch.packages.x86_64-linux.default;
-      packages.x86_64-linux.metrolist-kmp-flake = inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
-      packages.x86_64-linux.horizon-launcher = inputs.horizon-flake.packages.x86_64-linux.default;
+      packages.x86_64-linux.metrolist-kmp-flake =
+        inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
+      packages.x86_64-linux.horizon-launcher =
+        inputs.horizon-flake.packages.x86_64-linux.default;
       packages.x86_64-linux.lynx-share = inputs.lynx-share.packages.x86_64-linux.default;
       packages.x86_64-linux.larpcode = inputs.larpcode.packages.x86_64-linux.default;
     };
