@@ -1,10 +1,6 @@
 { pkgs, inputs, lib, config, ... }:
 
 {
-  environment.variables = {
-    RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
-  };
-
   imports = [
     ./hardware-configuration.nix
     ./disk/disk-config.nix
@@ -148,11 +144,11 @@
   security.sudo.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    alsa.support32Bit = true;
-    pulse.enable = true;
-  };
+      enable = true;
+      alsa.enable = true;
+      alsa.support32Bit = true;
+      pulse.enable = true;
+    };
 
   # User account
   users.users."matko" = {
@@ -191,13 +187,14 @@
       inkscape
       blender
       blockbench
-      lmms-flake
+      lmms
+      lynx-share
       anker-launcher
       pandora-launcher
       rootapp
       g3m
       metrolist-kmp-flake
-      libreoffice
+      onlyoffice-desktopeditors
       itch
       element-desktop
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -215,7 +212,7 @@
 
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
-    freecode
+    larpcode
     opencode
     bun
     dotnet-sdk_8

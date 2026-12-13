@@ -196,6 +196,7 @@
       blender
       blockbench
       lmms-flake
+      lynx-share
       anker-launcher
       pandora-launcher
       rootapp
