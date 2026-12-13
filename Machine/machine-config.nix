@@ -213,7 +213,6 @@
 
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
-    larpcode
     opencode
     bun
     dotnet-sdk_8
@@ -225,10 +224,7 @@
     python3
     clang-tools
     vesktop
-    (discord.override {
-        withOpenASAR = true;
-        withVencord = true;
-      })
+    discord
     usbutils
     p7zip
     appimage-run
