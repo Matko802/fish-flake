@@ -214,11 +214,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797188603,
-        "narHash": "sha256-uZvIC//d2qVMcD5dcnuo17R2zwnFA/5Zd8fftTI4ga4=",
+        "lastModified": 1797188755,
+        "narHash": "sha256-zPSUqGVoGLyTvadh5PAhKSYjnSNcW+LmJjtNYBNpaKk=",
         "owner": "Matko802",
         "repo": "horizon-flake",
-        "rev": "b47f5b6b4ddcb16126ed5c5254bcf5ed0bfb6f0c",
+        "rev": "b04a0b004f9135c1681799c34e4ad9c05cf1c4c8",
         "type": "github"
       },
       "original": {
