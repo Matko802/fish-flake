@@ -202,6 +202,7 @@
       rootapp
       g3m
       metrolist-kmp-flake
+      horizon-launcher
       onlyoffice-desktopeditors
       itch
       element-desktop

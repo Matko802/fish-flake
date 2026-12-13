@@ -207,6 +207,26 @@
         "type": "github"
       }
     },
+    "horizon-flake": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797188603,
+        "narHash": "sha256-uZvIC//d2qVMcD5dcnuo17R2zwnFA/5Zd8fftTI4ga4=",
+        "owner": "Matko802",
+        "repo": "horizon-flake",
+        "rev": "b47f5b6b4ddcb16126ed5c5254bcf5ed0bfb6f0c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Matko802",
+        "repo": "horizon-flake",
+        "type": "github"
+      }
+    },
     "jefetch": {
       "inputs": {
         "nixpkgs": [
@@ -539,6 +559,7 @@
         "anker-launcher": "anker-launcher",
         "g3m": "g3m",
         "helium-flake": "helium-flake",
+        "horizon-flake": "horizon-flake",
         "jefetch": "jefetch",
         "larpcode": "larpcode",
         "lmms-flake": "lmms-flake",
@@ -626,11 +647,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797161579,
-        "narHash": "sha256-c2EJECOZGTKtRpB62MaJGr/b0+BcSfmeSUmHEzOGOLI=",
+        "lastModified": 1797169686,
+        "narHash": "sha256-JWAfGV2H0ZAcBdgAiRFC/PFmTU7lcDpL1eFREofjLUw=",
         "owner": "Matko802",
         "repo": "sharkshell",
-        "rev": "80978a33322f7ef76374ab81062cd245c8bb4b5b",
+        "rev": "7248eb78005f0bed3127fd689164d337972b58f0",
         "type": "github"
       },
       "original": {

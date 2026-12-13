@@ -79,6 +79,10 @@
       url = "github:Matko802/metrolist-kmp-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    horizon-flake = {
+      url = "github:Matko802/horizon-flake";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
     nix-cachyos-kernel = {
       url = "github:xddxdd/nix-cachyos-kernel/release";
     };
@@ -107,6 +111,7 @@
       lynx-share,
       larpcode,
       metrolist-kmp-flake,
+      horizon-flake,
       nix-cachyos-kernel,
       ...
     }@inputs:
@@ -123,6 +128,7 @@
       jefetchOverlay = jefetch.overlays.default;
       protonCachyosOverlay = proton-cachyos.overlays.default;
       metrolistKmpFlakeOverlay = metrolist-kmp-flake.overlays.default;
+      horizonLauncherOverlay = horizon-flake.overlays.default;
       lynxShareOverlay = lynx-share.overlays.default;
       larpcodeOverlay = larpcode.overlays.default;
 
@@ -157,6 +163,7 @@
             jefetchOverlay
             protonCachyosOverlay
             metrolistKmpFlakeOverlay
+            horizonLauncherOverlay
             lynxShareOverlay
             larpcodeOverlay
             nix-cachyos-kernel.overlays.pinned
@@ -192,6 +199,7 @@
       packages.x86_64-linux.g3m = inputs.g3m.packages.x86_64-linux.default;
       packages.x86_64-linux.jefetch = inputs.jefetch.packages.x86_64-linux.default;
       packages.x86_64-linux.metrolist-kmp-flake = inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
+      packages.x86_64-linux.horizon-launcher = inputs.horizon-flake.packages.x86_64-linux.default;
       packages.x86_64-linux.lynx-share = inputs.lynx-share.packages.x86_64-linux.default;
       packages.x86_64-linux.larpcode = inputs.larpcode.packages.x86_64-linux.default;
     };
