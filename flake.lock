@@ -227,6 +227,26 @@
         "type": "github"
       }
     },
+    "larpcode": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797168257,
+        "narHash": "sha256-kmoMYGuToalEBdg7wsqXhz1KLIUIHAXjFjh+WTcwS30=",
+        "owner": "Matko802",
+        "repo": "LarpCode-Flake",
+        "rev": "690733e584500a01232b350e879b935eb8f6d874",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Matko802",
+        "repo": "LarpCode-Flake",
+        "type": "github"
+      }
+    },
     "lmms-flake": {
       "inputs": {
         "nixpkgs": [
@@ -520,6 +540,7 @@
         "g3m": "g3m",
         "helium-flake": "helium-flake",
         "jefetch": "jefetch",
+        "larpcode": "larpcode",
         "lmms-flake": "lmms-flake",
         "lynx-share": "lynx-share",
         "mchose-hub": "mchose-hub",

@@ -71,6 +71,10 @@
       url = "path:/mnt/ssd/My-Files/Projects/linux%20stuff/lynx-share-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    larpcode = {
+      url = "github:Matko802/LarpCode-Flake";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
     metrolist-kmp-flake = {
       url = "github:Matko802/metrolist-kmp-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -101,6 +105,7 @@
       proton-cachyos,
       mchose-hub,
       lynx-share,
+      larpcode,
       metrolist-kmp-flake,
       nix-cachyos-kernel,
       ...
@@ -119,11 +124,7 @@
       protonCachyosOverlay = proton-cachyos.overlays.default;
       metrolistKmpFlakeOverlay = metrolist-kmp-flake.overlays.default;
       lynxShareOverlay = lynx-share.overlays.default;
-      larpcodeOverlay =
-        final: _prev:
-        {
-          larpcode = final.callPackage ./larpcode.nix { };
-        };
+      larpcodeOverlay = larpcode.overlays.default;
 
       sharedModules = [
         inputs.sharkshell.nixosModules.default
@@ -192,6 +193,6 @@
       packages.x86_64-linux.jefetch = inputs.jefetch.packages.x86_64-linux.default;
       packages.x86_64-linux.metrolist-kmp-flake = inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
       packages.x86_64-linux.lynx-share = inputs.lynx-share.packages.x86_64-linux.default;
-      packages.x86_64-linux.larpcode = nixpkgs-unstable.legacyPackages.x86_64-linux.callPackage ./larpcode.nix { };
+      packages.x86_64-linux.larpcode = inputs.larpcode.packages.x86_64-linux.default;
     };
 }
