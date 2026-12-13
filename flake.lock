@@ -153,11 +153,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795742716,
-        "narHash": "sha256-ddfB/7u6gJk6VjxNOZit/MZssPhnFzC8BI5lfp6TuIk=",
+        "lastModified": 1796777749,
+        "narHash": "sha256-qcyNjaO/v0malsq7dh6Q8xyRVg1Q5GuRKPokD8iQVCM=",
         "owner": "cachix",
         "repo": "git-hooks.nix",
-        "rev": "26f3f17f0d64137a569aa30ad953a59ab6662be2",
+        "rev": "98ad280009bf252197b1ea9f47830b1792c48659",
         "type": "github"
       },
       "original": {
@@ -214,11 +214,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797188755,
-        "narHash": "sha256-zPSUqGVoGLyTvadh5PAhKSYjnSNcW+LmJjtNYBNpaKk=",
+        "lastModified": 1797189513,
+        "narHash": "sha256-EKX3/OnUngHHBeAZXyUEaOgsCko611H5dK1tX/F/uxU=",
         "owner": "Matko802",
         "repo": "horizon-flake",
-        "rev": "b04a0b004f9135c1681799c34e4ad9c05cf1c4c8",
+        "rev": "fbacd966f948fc4e2a4dc9767a7e025ce13a755f",
         "type": "github"
       },
       "original": {
@@ -521,11 +521,11 @@
         "std": "std"
       },
       "locked": {
-        "lastModified": 1796496866,
-        "narHash": "sha256-EsRW4Z2Pjb77zV5L3605hdw2wdzC/noc94xEY7zgvoc=",
+        "lastModified": 1797188667,
+        "narHash": "sha256-x8KouF79gFQHnFc2Bg6+PXlNyVKS+csdBY9LurJgdn4=",
         "owner": "Daaboulex",
         "repo": "proton-cachyos-nix",
-        "rev": "56c8e63e35a993a0a3f77405f640d3710e0cbaeb",
+        "rev": "837b7fac9b568ce99ec4b3808f8655ae128053a9",
         "type": "github"
       },
       "original": {
