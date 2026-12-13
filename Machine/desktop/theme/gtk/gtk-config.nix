@@ -49,6 +49,30 @@ in
     };
   };
 
+  systemd.user.services.xdg-desktop-portal = {
+    overrideStrategy = "asDropin";
+    unitConfig.After = [ "xdg-desktop-portal-gnome.service" ];
+    unitConfig.Wants = [ "xdg-desktop-portal-gnome.service" ];
+    unitConfig.PartOf = [ "xdg-desktop-portal-gnome.service" ];
+  };
+
+  systemd.user.services.xdg-desktop-portal-gnome = {
+    overrideStrategy = "asDropin";
+    unitConfig.After = [ "niri.service" ];
+    serviceConfig.ExecStartPre = "${pkgs.writeShellScript "wait-for-niri-mutter" ''
+      i=0
+      while [ "$i" -lt 300 ]; do
+        if ${pkgs.systemd}/bin/busctl --user --no-pager status org.gnome.Mutter.ScreenCast >/dev/null 2>&1 \
+          && ${pkgs.systemd}/bin/busctl --user --no-pager status org.gnome.Mutter.ServiceChannel >/dev/null 2>&1; then
+          exit 0
+        fi
+        ${pkgs.coreutils}/bin/sleep 0.1
+        i=$((i + 1))
+      done
+      exit 0
+    ''}";
+  };
+
   xdg.icons.fallbackCursorThemes = [ "Adwaita" ];
 
   programs.dconf = {
