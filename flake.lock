@@ -478,11 +478,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797602465,
-        "narHash": "sha256-/Kvl/KxsZV2Q4jx3laJZgLweiBiMuNkaiII02Jvqa1o=",
+        "lastModified": 1797603053,
+        "narHash": "sha256-+dJowRooRXbxbdMe1pIe2q+yiQb9wIgs34tApALQS0I=",
         "owner": "Matko802",
         "repo": "opencode-manager",
-        "rev": "5a0b9eea9d1ee80f2a70ddd9d8765fc5c3122b82",
+        "rev": "870ab98ef123726a8d06a146ced6ebd46aef636e",
         "type": "github"
       },
       "original": {
