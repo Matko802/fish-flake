@@ -20,6 +20,7 @@
     ./gaming/amd-gaming-config.nix
     ./mchose/mchose-config.nix
     ./udev/udev-config.nix
+    ./ollama/ollama-config.nix
   ];
 
   services.sharkshell = {
@@ -284,9 +285,6 @@
   programs.mosh = {
       enable = true;
     };
-  services.logind.settings.Login = {
-    HandlePowerKey = "ignore";
-  };
   # Custom DNS
   services.resolved = {
     enable = true;
