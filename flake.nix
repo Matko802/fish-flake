@@ -72,7 +72,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     opencode-manager = {
-      url = "path:/mnt/ssd/My-Files/Projects/linux%20stuff/opencode-flake";
+      url = "github:Matko802/opencode-manager";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     metrolist-kmp-flake = {

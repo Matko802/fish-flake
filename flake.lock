@@ -478,14 +478,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797601724,
-        "narHash": "sha256-WNy7lKTdTXxjuUKRlLBeoM+nU14Cvkz+2Zxy78EoVxk=",
-        "path": "/mnt/ssd/My-Files/Projects/linux stuff/opencode-flake",
-        "type": "path"
+        "lastModified": 1797602465,
+        "narHash": "sha256-/Kvl/KxsZV2Q4jx3laJZgLweiBiMuNkaiII02Jvqa1o=",
+        "owner": "Matko802",
+        "repo": "opencode-manager",
+        "rev": "5a0b9eea9d1ee80f2a70ddd9d8765fc5c3122b82",
+        "type": "github"
       },
       "original": {
-        "path": "/mnt/ssd/My-Files/Projects/linux stuff/opencode-flake",
-        "type": "path"
+        "owner": "Matko802",
+        "repo": "opencode-manager",
+        "type": "github"
       }
     },
     "pandora-launcher": {
