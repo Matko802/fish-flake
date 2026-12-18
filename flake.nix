@@ -71,8 +71,8 @@
       url = "path:/mnt/ssd/My-Files/Projects/linux%20stuff/lynx-share-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    larpcode = {
-      url = "github:Matko802/LarpCode-Flake";
+    opencode-manager = {
+      url = "path:/mnt/ssd/My-Files/Projects/linux%20stuff/opencode-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     metrolist-kmp-flake = {
@@ -109,7 +109,7 @@
       proton-cachyos,
       mchose-hub,
       lynx-share,
-      larpcode,
+      opencode-manager,
       metrolist-kmp-flake,
       horizon-flake,
       nix-cachyos-kernel,
@@ -130,7 +130,7 @@
       metrolistKmpFlakeOverlay = metrolist-kmp-flake.overlays.default;
       horizonLauncherOverlay = horizon-flake.overlays.default;
       lynxShareOverlay = lynx-share.overlays.default;
-      larpcodeOverlay = larpcode.overlays.default;
+      opencodeManagerOverlay = opencode-manager.overlays.default;
 
       sharedModules = [
         inputs.sharkshell.nixosModules.default
@@ -167,7 +167,7 @@
               metrolistKmpFlakeOverlay
               horizonLauncherOverlay
               lynxShareOverlay
-              larpcodeOverlay
+              opencodeManagerOverlay
               nix-cachyos-kernel.overlays.pinned
             ];
 
@@ -208,6 +208,7 @@
       packages.x86_64-linux.horizon-launcher =
         inputs.horizon-flake.packages.x86_64-linux.default;
       packages.x86_64-linux.lynx-share = inputs.lynx-share.packages.x86_64-linux.default;
-      packages.x86_64-linux.larpcode = inputs.larpcode.packages.x86_64-linux.default;
+      packages.x86_64-linux.opencode-manager =
+        inputs.opencode-manager.packages.x86_64-linux.default;
     };
 }

@@ -213,7 +213,9 @@
 
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
-    opencode
+    pkgs.openrgb-with-all-plugins
+    quickshell
+    opencode-manager
     bun
     dotnet-sdk_8
     mangojuice
@@ -234,7 +236,7 @@
     steamcmd
     btop
     starship
-    wine-wayland
+    wineWow64Packages.stagingFull
     winetricks
     protontricks
     proton-vpn
@@ -257,10 +259,14 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   hardware.i2c.enable = true;
+
   services.hardware.openrgb = {
     enable = true;
+    motherboard = "amd";
     package = pkgs.openrgb-with-all-plugins;
+    startupProfile = "case-rgb";
   };
+
   programs.nix-ld.enable = true;
   systemd.oomd.enable = true;
   programs.appimage = {
