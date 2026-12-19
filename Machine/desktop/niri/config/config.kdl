@@ -2,6 +2,7 @@ include optional=true "/home/matko/.config/sharkshell/niri/borders.kdl"
 include optional=true "/home/matko/.config/sharkshell/niri/transparency.kdl"
 include optional=true "/home/matko/.config/sharkshell/niri/blur.kdl"
 include optional=true "/home/matko/.config/sharkshell/niri/corners.kdl"
+include optional=true "/home/matko/.config/sharkshell/niri/keys.kdl"
 
 input {
     disable-power-key-handling
@@ -140,9 +141,6 @@ binds {
     Ctrl+Shift+Print { screenshot-window; }
     Shift+Print { spawn "sh" "-c" "niri msg action screenshot & event=$(timeout 120 niri msg --json event-stream | grep -m 1 \"ScreenshotCaptured\"); if [ -n \"$event\" ]; then latest=$(ls -t \"$HOME/Pictures/Screenshots/\" 2>/dev/null | head -n 1); if [ -n \"$latest\" ]; then wl-copy --type image/png < \"$HOME/Pictures/Screenshots/$latest\"; fi; fi"; }
 
-    XF86PowerOff allow-when-locked=true { spawn "powermenu"; }
-    XF86Calculator { spawn "gnome-calculator"; }
-
     Mod+Left { focus-column-left; }
     Mod+Right { focus-column-right; }
     Mod+Up { focus-window-up; }
@@ -206,11 +204,6 @@ binds {
     Mod+Ctrl+Right { focus-workspace-down; }
     Mod+Page_Down { focus-workspace-down; }
     Mod+Page_Up { focus-workspace-up; }
-
-    XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "-l" "1.0" "@DEFAULT_AUDIO_SINK@" "5%+"; }
-    XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%-"; }
-    XF86AudioMute allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
-    XF86AudioPlay allow-when-locked=true { spawn "playerctl" "play-pause"; }
 }
 recent-windows {
     binds {

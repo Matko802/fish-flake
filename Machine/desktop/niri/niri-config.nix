@@ -5,7 +5,6 @@
     environment.systemPackages = with pkgs; [
       wl-clipboard
       xwayland-satellite
-      playerctl
       satty
       libnotify
       cliphist

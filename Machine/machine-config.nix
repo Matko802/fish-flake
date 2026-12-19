@@ -265,7 +265,6 @@
     enable = true;
     motherboard = "amd";
     package = pkgs.openrgb-with-all-plugins;
-    startupProfile = "case-rgb";
   };
 
   programs.nix-ld.enable = true;
