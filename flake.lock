@@ -667,11 +667,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795018212,
-        "narHash": "sha256-hdsHjC6Qw9FvToiiauGRAdaiciirYwWrG2Y/qePniSI=",
+        "lastModified": 1797665304,
+        "narHash": "sha256-VMH7aekJiP21g8+7PD7cda7P+ZBzZQIHpsWGW/mmdG4=",
         "owner": "Matko802",
         "repo": "sharkvis",
-        "rev": "b24ebcca9216cfba9e853cbe9e107ffd48abdaf4",
+        "rev": "7462008725809dfe7416ba2a8f53d7a8c1124588",
         "type": "github"
       },
       "original": {
