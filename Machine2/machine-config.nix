@@ -28,10 +28,7 @@
     ../Machine/ollama/ollama-config.nix
   ];
 
-  services.sharkshell = {
-    enable = true;
-    fontName = config.custom.fontName;
-  };
+  services.sharkshell.fontName = config.custom.fontName;
 
   networking.hostName = "fishy";
 

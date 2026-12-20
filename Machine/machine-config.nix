@@ -24,10 +24,6 @@
     ./ollama/ollama-config.nix
   ];
 
-  services.sharkshell = {
-    enable = true;
-  };
-
   networking.hostName = "fishy";
 
   boot.loader.limine.enable = true;
