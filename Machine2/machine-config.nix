@@ -7,6 +7,7 @@
 
   imports = [
     ./hardware-configuration.nix
+    ../Machine/hardware/hardware-config.nix
     ../Machine/disk/disk-config.nix
     ../Machine/fonts/fonts-config.nix
     ../Machine/nh/nh-config.nix
@@ -41,23 +42,6 @@
   boot.kernelModules = [ "i2c-dev" "i2c-piix4" ];
   boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-x86_64-v3;
 
-  services.wivrn = {
-    enable = true;
-    openFirewall = true;
-    autoStart = true;
-    steam.importOXRRuntimes = true;
-  };
-
-  programs.steam = {
-    enable = true;
-    remotePlay.openFirewall = true;
-    dedicatedServer.openFirewall = true;
-    extraCompatPackages = with pkgs; [ proton-cachyos proton-ge-bin ];
-  };
-
-  programs.gamemode.enable = true;
-  programs.gamescope.enable = true;
-
   programs.localsend = {
       enable = true;
       openFirewall = true;
@@ -75,11 +59,6 @@
   security.pam.services.greetd.enableGnomeKeyring = true;
   security.pam.services.login.enableGnomeKeyring = true;
   programs.dconf.enable = true;
-
-  hardware.graphics = {
-    enable = true;
-    enable32Bit = true;
-  };
 
   services.flatpak.enable = true;
 
@@ -171,7 +150,6 @@
       qbittorrent
       telegram-desktop
       ruwa
-      prismlauncher
       helium
       kdePackages.kate
       mpv
@@ -182,20 +160,14 @@
       fetch
       fastfetch
       pear-desktop
-      godot
       baobab
       uv
       ffmpeg-full
-      wayvr
-      alcom
-      unityhub
-      mcpelauncher-ui-qt
       obsidian
       krita
       gimp
       inkscape
       blender
-      blockbench
       lmms-flake
       lynx-share
       anker-launcher
@@ -205,7 +177,6 @@
       metrolist-kmp-flake
       horizon-launcher
       onlyoffice-desktopeditors
-      itch
       element-desktop
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
       seahorse
@@ -224,8 +195,6 @@
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
     dotnet-sdk_8
-    mangojuice
-    mangohud
     fuse
     git
     nodejs
@@ -237,19 +206,13 @@
     appimage-run
     bazaar
     rpi-imager
-    steamcmd
     btop
     starship
     wine-wayland
-    winetricks
-    protontricks
     proton-vpn
-    lutris
     unzip
     gnome-calculator
     gparted
-    umu-launcher
-    faugus-launcher
     setxkbmap
     android-tools
     papirus-icon-theme

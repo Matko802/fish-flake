@@ -1,9 +1,41 @@
 { pkgs, lib, ... }:
 {
-  hardware.amdgpu.overdrive.enable = true;
-  services.lact.enable = true;
+  services.wivrn = {
+    enable = true;
+    openFirewall = true;
+    autoStart = true;
+    steam.importOXRRuntimes = true;
+  };
+
+  programs.steam = {
+    enable = true;
+    remotePlay.openFirewall = true;
+    dedicatedServer.openFirewall = true;
+    extraCompatPackages = with pkgs; [ proton-cachyos proton-ge-bin ];
+  };
+  programs.gamemode.enable = true;
+  programs.gamescope.enable = true;
+
   users.users."matko".extraGroups = [ "gamemode" ];
+  users.users."matko".packages = with pkgs; [
+    prismlauncher
+    wayvr
+    alcom
+    unityhub
+    mcpelauncher-ui-qt
+    itch
+    godot
+    blockbench
+  ];
+
   environment.systemPackages = with pkgs; [
-    lact
+    mangojuice
+    mangohud
+    steamcmd
+    winetricks
+    protontricks
+    lutris
+    umu-launcher
+    faugus-launcher
   ];
 }
