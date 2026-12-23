@@ -1,25 +1,5 @@
 {
   "nodes": {
-    "anker-launcher": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796838792,
-        "narHash": "sha256-+d6fNzQsY+FQyl3GIK6HNsRhYY6oR54VdK0XTXWG0SA=",
-        "owner": "Matko802",
-        "repo": "anker-launcher-flake",
-        "rev": "1e574026f0de99ecb936382b11246583da8079ec",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Matko802",
-        "repo": "anker-launcher-flake",
-        "type": "github"
-      }
-    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -204,26 +184,6 @@
       "original": {
         "owner": "nix-community",
         "repo": "home-manager",
-        "type": "github"
-      }
-    },
-    "horizon-flake": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798021907,
-        "narHash": "sha256-3ezjomP3bI2QXnJtFylc8e/4x4yr3OYftNlBcebPqrs=",
-        "owner": "Matko802",
-        "repo": "horizon-flake",
-        "rev": "0d1ba0ecb8dd354b60342df4a96895859d38ee17",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Matko802",
-        "repo": "horizon-flake",
         "type": "github"
       }
     },
@@ -534,45 +494,6 @@
         "type": "github"
       }
     },
-    "protonvpn-next-flake": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ],
-        "protonvpn-next-src": "protonvpn-next-src"
-      },
-      "locked": {
-        "lastModified": 1797874322,
-        "narHash": "sha256-vDRqvLZbCDWnIn0RfQpMwGzLMRctBUUGlU/uzvcdL7c=",
-        "owner": "Matko802",
-        "repo": "protonvpn-next-flake",
-        "rev": "c49b3b9bf6b967b8df59782f6db4aed764ca94c2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Matko802",
-        "repo": "protonvpn-next-flake",
-        "type": "github"
-      }
-    },
-    "protonvpn-next-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797508020,
-        "narHash": "sha256-9QvIGY2RjgKhj6J37R8GSvGI8Tn3EoImWiP85/z9x8c=",
-        "ref": "refs/heads/master",
-        "rev": "d4f7e61f8373607e238e8a0b42f1b332630d5a52",
-        "revCount": 250,
-        "submodules": true,
-        "type": "git",
-        "url": "https://gitlab.com/SMH01/pvpn-next-desktop.git"
-      },
-      "original": {
-        "submodules": true,
-        "type": "git",
-        "url": "https://gitlab.com/SMH01/pvpn-next-desktop.git"
-      }
-    },
     "qtengine": {
       "inputs": {
         "nixpkgs": [
@@ -596,10 +517,8 @@
     },
     "root": {
       "inputs": {
-        "anker-launcher": "anker-launcher",
         "g3m": "g3m",
         "helium-flake": "helium-flake",
-        "horizon-flake": "horizon-flake",
         "jefetch": "jefetch",
         "lmms-flake": "lmms-flake",
         "lynx-share": "lynx-share",
@@ -611,7 +530,6 @@
         "opencode-manager": "opencode-manager",
         "pandora-launcher": "pandora-launcher",
         "proton-cachyos": "proton-cachyos",
-        "protonvpn-next-flake": "protonvpn-next-flake",
         "rootapp": "rootapp",
         "ruwa": "ruwa",
         "shark-scrp": "shark-scrp",

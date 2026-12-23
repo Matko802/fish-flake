@@ -18,7 +18,6 @@
     ./gpu-screen-recorder/gsr-config.nix
     ./gaming/amd-gaming-config.nix
     ./mchose/mchose-config.nix
-    ./protonvpn-next/protonvpn-next-config.nix
     ./udev/udev-config.nix
     ./ollama/ollama-config.nix
   ];
