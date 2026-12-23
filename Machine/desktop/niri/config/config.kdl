@@ -135,7 +135,7 @@ binds {
     Mod+W { toggle-overview; }
     Mod+V { spawn "clipboard"; }
     Mod+N { spawn "clockmenu"; }
-    Mod+P { spawn "hyprpicker" "--autocopy"; }
+    Mod+P { spawn "colorpicker"; }
 
     Print { screenshot-screen; }
     Ctrl+Shift+Print { screenshot-window; }

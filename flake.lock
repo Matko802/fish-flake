@@ -214,11 +214,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797748854,
-        "narHash": "sha256-XD5qXJsvPlEm29foSfxrpMFr16a9YqidQ8FsBbLyUHU=",
+        "lastModified": 1798021907,
+        "narHash": "sha256-3ezjomP3bI2QXnJtFylc8e/4x4yr3OYftNlBcebPqrs=",
         "owner": "Matko802",
         "repo": "horizon-flake",
-        "rev": "8438d9551e7df50e07a9fdffd07e12392a367a52",
+        "rev": "0d1ba0ecb8dd354b60342df4a96895859d38ee17",
         "type": "github"
       },
       "original": {
@@ -309,11 +309,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797748101,
-        "narHash": "sha256-opv7Q+LQpPj7495UwuBvAfbOZ22E9WHUObNnN8Z7MQM=",
+        "lastModified": 1798013362,
+        "narHash": "sha256-vw1lC0kyVS6v38SuqUmlFK+F34Go3TqZEZ2hYdvN4M4=",
         "owner": "Matko802",
         "repo": "metrolist-kmp-flake",
-        "rev": "98abaac3202810d10e9f576040612e0ee9432d29",
+        "rev": "1cc90e25a79b67921c7c1eea8da8ffe8e9cb533b",
         "type": "github"
       },
       "original": {
@@ -347,11 +347,11 @@
     "nightly-sources": {
       "flake": false,
       "locked": {
-        "lastModified": 1797748097,
-        "narHash": "sha256-ZPwkg8itH0cwkivs/NU1X/mLOPbK9GjveX4RimhuX6k=",
+        "lastModified": 1798013343,
+        "narHash": "sha256-FQJ87FK/hP4jLG4Ezu8s1D7YLG1RMMQnjNlRcSV/xwY=",
         "owner": "Matko802",
         "repo": "metrolist-kmp-flake",
-        "rev": "402fc068350a8bb23780982a65d32ced6058c5e1",
+        "rev": "7f111f9a865082e7703ceb40d52d0a32f44b1aaf",
         "type": "github"
       },
       "original": {
@@ -368,11 +368,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797712870,
-        "narHash": "sha256-sU8q6oYL6OP97LaX0pifdPN421wntTiNghNd+PYyA8o=",
+        "lastModified": 1797978802,
+        "narHash": "sha256-bw2ZUPLhIS1qK347hxzJED/LCZLrJV8zZ0DmY5VEcMk=",
         "owner": "xddxdd",
         "repo": "nix-cachyos-kernel",
-        "rev": "c2cd0f8905daa90e9baa3bd8dd93be8a82355573",
+        "rev": "1e39e1a21e2e6452cf797b305929956fce6b8779",
         "type": "github"
       },
       "original": {
@@ -384,11 +384,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797663613,
-        "narHash": "sha256-9jjnD44CEUNjsmiDa2a8KeN1Z9ZrAhy3U7OP/SA0Aro=",
+        "lastModified": 1797958690,
+        "narHash": "sha256-2pJhkEkZ3Pz6KNF1GfdcaPlzGO0WbijWihMIXruUTkY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "65f9a5f6d425dbe305d68d05b38ed47e2d852511",
+        "rev": "ffe81c1c3387509a8f9d2062a62847df3b723caf",
         "type": "github"
       },
       "original": {
@@ -521,11 +521,11 @@
         "std": "std"
       },
       "locked": {
-        "lastModified": 1797509982,
-        "narHash": "sha256-eY/bw3K4JNL0CdG7fedGWhP37+30gyGm562CsdXZWds=",
+        "lastModified": 1797761466,
+        "narHash": "sha256-2v2u/19GTI78b/jmcw2i+N8TDRTe0fGn/B9LmbMT/8U=",
         "owner": "Daaboulex",
         "repo": "proton-cachyos-nix",
-        "rev": "1253a1c5225dab204f5a5a44664639d40c10a8e7",
+        "rev": "91c19f5aae2e027f99ca7531d8ebbebe562e025c",
         "type": "github"
       },
       "original": {
@@ -534,10 +534,50 @@
         "type": "github"
       }
     },
-    "qtengine": {
+    "protonvpn-next-flake": {
       "inputs": {
         "nixpkgs": [
           "nixpkgs-unstable"
+        ],
+        "protonvpn-next-src": "protonvpn-next-src"
+      },
+      "locked": {
+        "lastModified": 1797874322,
+        "narHash": "sha256-vDRqvLZbCDWnIn0RfQpMwGzLMRctBUUGlU/uzvcdL7c=",
+        "owner": "Matko802",
+        "repo": "protonvpn-next-flake",
+        "rev": "c49b3b9bf6b967b8df59782f6db4aed764ca94c2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Matko802",
+        "repo": "protonvpn-next-flake",
+        "type": "github"
+      }
+    },
+    "protonvpn-next-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797508020,
+        "narHash": "sha256-9QvIGY2RjgKhj6J37R8GSvGI8Tn3EoImWiP85/z9x8c=",
+        "ref": "refs/heads/master",
+        "rev": "d4f7e61f8373607e238e8a0b42f1b332630d5a52",
+        "revCount": 250,
+        "submodules": true,
+        "type": "git",
+        "url": "https://gitlab.com/SMH01/pvpn-next-desktop.git"
+      },
+      "original": {
+        "submodules": true,
+        "type": "git",
+        "url": "https://gitlab.com/SMH01/pvpn-next-desktop.git"
+      }
+    },
+    "qtengine": {
+      "inputs": {
+        "nixpkgs": [
+          "sharkshell",
+          "nixpkgs"
         ]
       },
       "locked": {
@@ -571,7 +611,7 @@
         "opencode-manager": "opencode-manager",
         "pandora-launcher": "pandora-launcher",
         "proton-cachyos": "proton-cachyos",
-        "qtengine": "qtengine",
+        "protonvpn-next-flake": "protonvpn-next-flake",
         "rootapp": "rootapp",
         "ruwa": "ruwa",
         "shark-scrp": "shark-scrp",
@@ -644,14 +684,15 @@
       "inputs": {
         "nixpkgs": [
           "nixpkgs-unstable"
-        ]
+        ],
+        "qtengine": "qtengine"
       },
       "locked": {
-        "lastModified": 1797761526,
-        "narHash": "sha256-fskJt+RGO5BsqvqEK+ZmWlp+jYtQw5sHEGWOHyknm6c=",
+        "lastModified": 1798028406,
+        "narHash": "sha256-nx0HvP0KQ4hGx3JoM55H2OH+Kl+e9VEvd3euJzY3Jsw=",
         "owner": "Matko802",
         "repo": "sharkshell",
-        "rev": "53dac9da0f35556b9f6e621e650f86997b18b406",
+        "rev": "131008c8a561d13137bb6b2e1a33e97c2d39164d",
         "type": "github"
       },
       "original": {
@@ -667,11 +708,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797761535,
-        "narHash": "sha256-5MMgAsofqQD2EEp6VXQxXuJjGNBGAC8alo1tgWHKoVA=",
+        "lastModified": 1798018786,
+        "narHash": "sha256-HLzI3qxwUB6XUSB7shbeK4ZGFNVO1DpgKv+tRcQZRHM=",
         "owner": "Matko802",
         "repo": "sharkvis",
-        "rev": "83a9fbc8a0fc1115f1c48b3180b82fcb484e406e",
+        "rev": "b5dc06ba13ea2283ae9da942c27f8988a558ca05",
         "type": "github"
       },
       "original": {
@@ -715,11 +756,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797731597,
-        "narHash": "sha256-Y8I+0CK30+qMQf6cTrmoZf6ibBicKwTOfHiwmMUbx1k=",
+        "lastModified": 1798002116,
+        "narHash": "sha256-9jW0w9zu8jpfkimW4lPRvefMLYd8xzh6ZC0Ci0JNBMw=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "7f20ff3dfab3ff8ef4099cb401e565aba728c790",
+        "rev": "cb75f999cdc39fb1640c4fb54b7c70ca580adf2e",
         "type": "github"
       },
       "original": {

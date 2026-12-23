@@ -11,10 +11,6 @@
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    qtengine = {
-      url = "github:kossLAN/qtengine";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     sharkvis = {
       url = "github:Matko802/sharkvis";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -33,10 +29,6 @@
     };
     lmms-flake = {
       url = "github:Matko802/lmms-appimage-nix";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-    anker-launcher = {
-      url = "github:Matko802/anker-launcher-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     ruwa = {
@@ -79,10 +71,6 @@
       url = "github:Matko802/metrolist-kmp-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    horizon-flake = {
-      url = "github:Matko802/horizon-flake";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     nix-cachyos-kernel = {
       url = "github:xddxdd/nix-cachyos-kernel/release";
     };
@@ -95,12 +83,10 @@
       nixpkgs-unstable,
       helium-flake,
       zen-browser,
-      qtengine,
       sharkvis,
       mocktail,
       shark-scrp,
       lmms-flake,
-      anker-launcher,
       ruwa,
       pandora-launcher,
       rootapp,
@@ -111,7 +97,6 @@
       lynx-share,
       opencode-manager,
       metrolist-kmp-flake,
-      horizon-flake,
       nix-cachyos-kernel,
       ...
     }@inputs:
@@ -120,7 +105,6 @@
       sharkvisOverlay = sharkvis.overlays.default;
       sharkScrpOverlay = shark-scrp.overlays.default;
       lmmsFlakeOverlay = lmms-flake.overlays.default;
-      ankerLauncherOverlay = anker-launcher.overlays.default;
       ruwaOverlay = ruwa.overlays.default;
       pandoraLauncherOverlay = pandora-launcher.overlays.default;
       rootappOverlay = rootapp.overlays.default;
@@ -128,7 +112,6 @@
       jefetchOverlay = jefetch.overlays.default;
       protonCachyosOverlay = proton-cachyos.overlays.default;
       metrolistKmpFlakeOverlay = metrolist-kmp-flake.overlays.default;
-      horizonLauncherOverlay = horizon-flake.overlays.default;
       lynxShareOverlay = lynx-share.overlays.default;
       opencodeManagerOverlay = opencode-manager.overlays.default;
 
@@ -157,7 +140,6 @@
               sharkvisOverlay
               sharkScrpOverlay
               lmmsFlakeOverlay
-              ankerLauncherOverlay
               pandoraLauncherOverlay
               rootappOverlay
               g3mOverlay
@@ -165,7 +147,6 @@
               jefetchOverlay
               protonCachyosOverlay
               metrolistKmpFlakeOverlay
-              horizonLauncherOverlay
               lynxShareOverlay
               opencodeManagerOverlay
               nix-cachyos-kernel.overlays.pinned
@@ -197,18 +178,12 @@
       packages.x86_64-linux.zen-browser = inputs.zen-browser.packages.x86_64-linux.default;
       packages.x86_64-linux.shark-scrp = inputs.shark-scrp.packages.x86_64-linux.default;
       packages.x86_64-linux.lmms-flake = inputs.lmms-flake.packages.x86_64-linux.default;
-      packages.x86_64-linux.anker-launcher = inputs.anker-launcher.packages.x86_64-linux.default;
       packages.x86_64-linux.ruwa = inputs.ruwa.packages.x86_64-linux.default;
       packages.x86_64-linux.pandora-launcher = inputs.pandora-launcher.packages.x86_64-linux.default;
       packages.x86_64-linux.rootapp = inputs.rootapp.packages.x86_64-linux.default;
       packages.x86_64-linux.g3m = inputs.g3m.packages.x86_64-linux.default;
       packages.x86_64-linux.jefetch = inputs.jefetch.packages.x86_64-linux.default;
-      packages.x86_64-linux.metrolist-kmp-flake =
-        inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
-      packages.x86_64-linux.horizon-launcher =
-        inputs.horizon-flake.packages.x86_64-linux.default;
-      packages.x86_64-linux.lynx-share = inputs.lynx-share.packages.x86_64-linux.default;
-      packages.x86_64-linux.opencode-manager =
-        inputs.opencode-manager.packages.x86_64-linux.default;
+      packages.x86_64-linux.metrolist-kmp-flake = inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
+      packages.x86_64-linux.opencode-manager = inputs.opencode-manager.packages.x86_64-linux.default;
     };
 }

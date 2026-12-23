@@ -14,12 +14,11 @@
     ./helix/helix-config.nix
     ./nautilus/nautilus-config.nix
     ./desktop/niri/niri-config.nix
-    ./desktop/theme/gtk/gtk-config.nix
-    ./desktop/theme/qtengine/qtengine-config.nix
     ./virtualization/kvm/kvm-config.nix
     ./gpu-screen-recorder/gsr-config.nix
     ./gaming/amd-gaming-config.nix
     ./mchose/mchose-config.nix
+    ./protonvpn-next/protonvpn-next-config.nix
     ./udev/udev-config.nix
     ./ollama/ollama-config.nix
   ];
@@ -45,7 +44,6 @@
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
   security.pam.services.login.enableGnomeKeyring = true;
-  programs.dconf.enable = true;
 
   services.flatpak.enable = true;
 
@@ -157,13 +155,10 @@
       inkscape
       blender
       lmms
-      lynx-share
-      anker-launcher
       pandora-launcher
       rootapp
       g3m
       metrolist-kmp-flake
-      horizon-launcher
       onlyoffice-desktopeditors
       element-desktop
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -208,8 +203,6 @@
     gparted
     setxkbmap
     android-tools
-    papirus-icon-theme
-    adwaita-icon-theme
     sound-theme-freedesktop
     ventoy
     kitty

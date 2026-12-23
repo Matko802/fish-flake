@@ -18,12 +18,11 @@
     ../Machine/helix/helix-config.nix
     ../Machine/nautilus/nautilus-config.nix
     ../Machine/desktop/niri/niri-config.nix
-    ../Machine/desktop/theme/gtk/gtk-config.nix
-    ../Machine/desktop/theme/qtengine/qtengine-config.nix
     ../Machine/virtualization/kvm/kvm-config.nix
     ../Machine/gpu-screen-recorder/gsr-config.nix
     ../Machine/gaming/amd-gaming-config.nix
     ../Machine/mchose/mchose-config.nix
+    ../Machine/protonvpn-next/protonvpn-next-config.nix
     ../Machine/udev/udev-config.nix
     ../Machine/ollama/ollama-config.nix
   ];
@@ -55,7 +54,6 @@
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
   security.pam.services.login.enableGnomeKeyring = true;
-  programs.dconf.enable = true;
 
   services.flatpak.enable = true;
 
@@ -212,8 +210,6 @@
     gparted
     setxkbmap
     android-tools
-    papirus-icon-theme
-    adwaita-icon-theme
     sound-theme-freedesktop
     ventoy
     kitty

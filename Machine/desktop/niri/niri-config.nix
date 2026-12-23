@@ -9,7 +9,6 @@
       satty
       libnotify
       cliphist
-      hyprpicker
       snixembed
     ];
 
