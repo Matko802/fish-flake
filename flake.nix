@@ -59,10 +59,6 @@
       url = "github:Matko802/metrolist-kmp-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    nix-cachyos-kernel = {
-      url = "github:xddxdd/nix-cachyos-kernel/release";
-    };
-
   };
 
   outputs =
@@ -82,7 +78,6 @@
       proton-cachyos,
       opencode-manager,
       metrolist-kmp-flake,
-      nix-cachyos-kernel,
       ...
     }@inputs:
     let
@@ -110,12 +105,6 @@
               auto-optimise-store = true;
               keep-outputs = true;
               keep-derivations = true;
-              extra-substituters = [
-                "https://cache.lantian.pub/lantian"
-              ];
-              extra-trusted-public-keys = [
-                "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
-              ];
             };
 
             nixpkgs.overlays = [
@@ -130,7 +119,6 @@
               protonCachyosOverlay
               metrolistKmpFlakeOverlay
               opencodeManagerOverlay
-              nix-cachyos-kernel.overlays.pinned
             ];
           }
         )

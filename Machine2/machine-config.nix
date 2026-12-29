@@ -26,8 +26,7 @@
   boot.loader.limine.maxGenerations = 25;
   boot.loader.efi.canTouchEfiVariables = true;
   boot.kernelModules = [ "i2c-dev" "i2c-piix4" ];
-  boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-x86_64-v3;
-  boot.kernelParams = [ "amd_pstate=active" ];
+  boot.kernelPackages = pkgs.linuxPackages_zen;
 
   zramSwap = {
     enable = true;
