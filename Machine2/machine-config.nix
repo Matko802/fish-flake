@@ -4,6 +4,7 @@
   imports = [
     ./hardware-configuration.nix
     ./hardware/hardware-config.nix
+    ./touchpad/touchpad.nix
     ./disk/disk-config.nix
     ./fonts/fonts-config.nix
     ./nh/nh-config.nix

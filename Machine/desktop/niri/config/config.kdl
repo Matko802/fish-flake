@@ -18,9 +18,9 @@ input {
     }
     touchpad {
         tap
-        dwt
-        accel-profile "adaptive"
-        accel-speed 0.0
+        natural-scroll
+        accel-profile "flat"
+        accel-speed 0.2
     }
     mouse {
         accel-profile "adaptive"

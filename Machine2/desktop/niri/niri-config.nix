@@ -4,12 +4,8 @@
     services.sharkshell.enable = true;
 
     environment.systemPackages = with pkgs; [
-      wl-clipboard
       xwayland-satellite
       satty
-      libnotify
-      cliphist
-      snixembed
     ];
 
     systemd.tmpfiles.rules = [

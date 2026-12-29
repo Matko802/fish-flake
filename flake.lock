@@ -549,11 +549,11 @@
         "qtengine": "qtengine"
       },
       "locked": {
-        "lastModified": 1798550984,
-        "narHash": "sha256-UVE2bhcoMunL0IhMh0BDzQ9UvE5tQJ65JZ/r4S45h3M=",
+        "lastModified": 1798567916,
+        "narHash": "sha256-2gBNimRsF8H7fltrEVSF79O/QhLHEVpPwFM69EfmZrw=",
         "owner": "Matko802",
         "repo": "sharkshell",
-        "rev": "7987565d76f27dc41339e145cda31d26d49d6bfd",
+        "rev": "bebb8787e47c21ee285ececd7e8c5d1bb7ea4155",
         "type": "github"
       },
       "original": {
