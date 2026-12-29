@@ -4,7 +4,6 @@
   imports = [
     ./hardware-configuration.nix
     ./hardware/hardware-config.nix
-    ./disk/disk-config.nix
     ./fonts/fonts-config.nix
     ./nh/nh-config.nix
     ./fish/fish-config.nix

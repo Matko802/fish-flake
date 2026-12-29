@@ -4,7 +4,6 @@
   imports = [
     ./hardware-configuration.nix
     ./hardware/hardware-config.nix
-    ./disk/disk-config.nix
     ./fonts/fonts-config.nix
     ./nh/nh-config.nix
     ./fish/fish-config.nix
@@ -14,7 +13,6 @@
     ./helix/helix-config.nix
     ./nautilus/nautilus-config.nix
     ./desktop/niri/niri-config.nix
-    ./virtualization/kvm/kvm-config.nix
     ./gpu-screen-recorder/gsr-config.nix
     ./gaming/amd-gaming-config.nix
     ./udev/udev-config.nix
@@ -29,6 +27,13 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.kernelModules = [ "i2c-dev" "i2c-piix4" ];
   boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-x86_64-v3;
+  boot.kernelParams = [ "amd_pstate=active" ];
+
+  zramSwap = {
+    enable = true;
+    memoryPercent = 25;
+  };
+  services.fstrim.enable = true;
 
   programs.kdeconnect.enable = true;
   services.udisks2.enable = true;
@@ -174,7 +179,6 @@
 
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
-    pkgs.openrgb-with-all-plugins
     quickshell
     opencode-manager
     bun
@@ -210,12 +214,6 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   hardware.i2c.enable = true;
-
-  services.hardware.openrgb = {
-    enable = true;
-    motherboard = "amd";
-    package = pkgs.openrgb-with-all-plugins;
-  };
 
   programs.nix-ld.enable = true;
   systemd.oomd.enable = true;

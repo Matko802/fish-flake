@@ -2,8 +2,7 @@
 {
   services.ollama = {
     enable = true;
-    package = pkgs.ollama-rocm;
-    rocmOverrideGfx = "10.3.0";
+    package = pkgs.ollama;
     environmentVariables = {
       OLLAMA_KEEP_ALIVE = "0";
       OLLAMA_NUM_PARALLEL = "1";

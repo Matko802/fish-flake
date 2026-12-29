@@ -1,12 +1,5 @@
 { pkgs, lib, ... }:
 {
-  services.wivrn = {
-    enable = true;
-    openFirewall = true;
-    autoStart = false;
-    steam.importOXRRuntimes = true;
-  };
-
   programs.steam = {
     enable = true;
     remotePlay.openFirewall = true;
@@ -19,8 +12,6 @@
   users.users."matko".extraGroups = [ "gamemode" ];
   users.users."matko".packages = with pkgs; [
     prismlauncher
-    wayvr
-    alcom
     unityhub
     mcpelauncher-ui-qt
     itch
