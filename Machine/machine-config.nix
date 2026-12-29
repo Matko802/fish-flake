@@ -29,7 +29,6 @@
   boot.kernelModules = [ "i2c-dev" "i2c-piix4" ];
   boot.kernelPackages = pkgs.linuxPackages_zen;
 
-  programs.kdeconnect.enable = true;
   services.udisks2.enable = true;
   services.fwupd.enable = true;
   services.upower.enable = true;
@@ -160,6 +159,7 @@
       inputs.mocktail.packages.x86_64-linux.default
       seahorse
       epic-games-launcher
+      localsend
     ];
   };
 

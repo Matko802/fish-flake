@@ -34,7 +34,6 @@
   };
   services.fstrim.enable = true;
 
-  programs.kdeconnect.enable = true;
   services.udisks2.enable = true;
   services.fwupd.enable = true;
   services.upower.enable = true;
@@ -165,6 +164,7 @@
       inputs.mocktail.packages.x86_64-linux.default
       seahorse
       epic-games-launcher
+      localsend
     ];
   };
 
