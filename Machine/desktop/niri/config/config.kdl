@@ -130,6 +130,7 @@ binds {
     Mod+Period { spawn "emojipicker"; }
     Mod+Space { spawn "launcher"; }
     Mod+Alt+Space { spawn "settingsmenu"; }
+    Mod+I { spawn "quicksettings"; }
     Mod+F { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
     Mod+W { toggle-overview; }

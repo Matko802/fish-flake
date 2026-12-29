@@ -43,10 +43,6 @@
       url = "github:Matko802/rootapp-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    g3m = {
-      url = "github:Matko802/g3m-flake";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     sharkshell = {
       url = "github:Matko802/sharkshell";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -90,7 +86,6 @@
       ruwa,
       pandora-launcher,
       rootapp,
-      g3m,
       jefetch,
       proton-cachyos,
       mchose-hub,
@@ -108,7 +103,6 @@
       ruwaOverlay = ruwa.overlays.default;
       pandoraLauncherOverlay = pandora-launcher.overlays.default;
       rootappOverlay = rootapp.overlays.default;
-      g3mOverlay = g3m.overlays.default;
       jefetchOverlay = jefetch.overlays.default;
       protonCachyosOverlay = proton-cachyos.overlays.default;
       metrolistKmpFlakeOverlay = metrolist-kmp-flake.overlays.default;
@@ -142,7 +136,6 @@
               lmmsFlakeOverlay
               pandoraLauncherOverlay
               rootappOverlay
-              g3mOverlay
               ruwaOverlay
               jefetchOverlay
               protonCachyosOverlay
@@ -150,10 +143,6 @@
               lynxShareOverlay
               opencodeManagerOverlay
               nix-cachyos-kernel.overlays.pinned
-            ];
-
-            environment.systemPackages = [
-              inputs.mocktail.packages.x86_64-linux.default
             ];
           }
         )
@@ -181,7 +170,6 @@
       packages.x86_64-linux.ruwa = inputs.ruwa.packages.x86_64-linux.default;
       packages.x86_64-linux.pandora-launcher = inputs.pandora-launcher.packages.x86_64-linux.default;
       packages.x86_64-linux.rootapp = inputs.rootapp.packages.x86_64-linux.default;
-      packages.x86_64-linux.g3m = inputs.g3m.packages.x86_64-linux.default;
       packages.x86_64-linux.jefetch = inputs.jefetch.packages.x86_64-linux.default;
       packages.x86_64-linux.metrolist-kmp-flake = inputs.metrolist-kmp-flake.packages.x86_64-linux.default;
       packages.x86_64-linux.opencode-manager = inputs.opencode-manager.packages.x86_64-linux.default;

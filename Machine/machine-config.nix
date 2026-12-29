@@ -144,7 +144,6 @@
       jefetch
       fetch
       fastfetch
-      pear-desktop
       baobab
       uv
       ffmpeg-full
@@ -156,12 +155,13 @@
       lmms
       pandora-launcher
       rootapp
-      g3m
       metrolist-kmp-flake
       onlyoffice-desktopeditors
       element-desktop
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.mocktail.packages.x86_64-linux.default
       seahorse
+      epic-games-launcher
     ];
   };
 
@@ -183,7 +183,7 @@
     fuse
     git
     nodejs
-    python3
+    python316
     clang-tools
     vesktop
     discord

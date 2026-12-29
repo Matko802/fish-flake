@@ -7,6 +7,7 @@
     bubblewrap
     libmtp
     rar
+    _7zz
   ];
 
   services.gvfs.enable = true;

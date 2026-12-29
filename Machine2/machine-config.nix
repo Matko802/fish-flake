@@ -1,33 +1,26 @@
 { pkgs, inputs, lib, config, ... }:
 
 {
-  environment.variables = {
-    RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
-  };
-
   imports = [
     ./hardware-configuration.nix
-    ../Machine/hardware/hardware-config.nix
-    ../Machine/disk/disk-config.nix
-    ../Machine/fonts/fonts-config.nix
-    ../Machine/nh/nh-config.nix
-    ../Machine/fish/fish-config.nix
-    ../Machine/Starship/starship-config.nix
-    ../Machine/kitty/kitty-config.nix
-    ../Machine/mpv/mpv-config.nix
-    ../Machine/helix/helix-config.nix
-    ../Machine/nautilus/nautilus-config.nix
-    ../Machine/desktop/niri/niri-config.nix
-    ../Machine/virtualization/kvm/kvm-config.nix
-    ../Machine/gpu-screen-recorder/gsr-config.nix
-    ../Machine/gaming/amd-gaming-config.nix
-    ../Machine/mchose/mchose-config.nix
-    ../Machine/protonvpn-next/protonvpn-next-config.nix
-    ../Machine/udev/udev-config.nix
-    ../Machine/ollama/ollama-config.nix
+    ./hardware/hardware-config.nix
+    ./disk/disk-config.nix
+    ./fonts/fonts-config.nix
+    ./nh/nh-config.nix
+    ./fish/fish-config.nix
+    ./Starship/starship-config.nix
+    ./kitty/kitty-config.nix
+    ./mpv/mpv-config.nix
+    ./helix/helix-config.nix
+    ./nautilus/nautilus-config.nix
+    ./desktop/niri/niri-config.nix
+    ./virtualization/kvm/kvm-config.nix
+    ./gpu-screen-recorder/gsr-config.nix
+    ./gaming/amd-gaming-config.nix
+    ./mchose/mchose-config.nix
+    ./udev/udev-config.nix
+    ./ollama/ollama-config.nix
   ];
-
-  services.sharkshell.fontName = config.custom.fontName;
 
   networking.hostName = "fishy";
 
@@ -38,11 +31,7 @@
   boot.kernelModules = [ "i2c-dev" "i2c-piix4" ];
   boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-x86_64-v3;
 
-  programs.localsend = {
-      enable = true;
-      openFirewall = true;
-    };
-
+  programs.kdeconnect.enable = true;
   services.udisks2.enable = true;
   services.fwupd.enable = true;
   services.upower.enable = true;
@@ -128,11 +117,11 @@
   security.sudo.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    alsa.support32Bit = true;
-    pulse.enable = true;
-  };
+      enable = true;
+      alsa.enable = true;
+      alsa.support32Bit = true;
+      pulse.enable = true;
+    };
 
   # User account
   users.users."matko" = {
@@ -141,6 +130,7 @@
     shell = pkgs.fish;
     extraGroups = [ "networkmanager" "wheel" "i2c" ];
     packages = with pkgs; [
+      supertuxkart
       audacity
       qbittorrent
       telegram-desktop
@@ -154,7 +144,6 @@
       jefetch
       fetch
       fastfetch
-      pear-desktop
       baobab
       uv
       ffmpeg-full
@@ -163,24 +152,21 @@
       gimp
       inkscape
       blender
-      lmms-flake
-      lynx-share
-      anker-launcher
+      lmms
       pandora-launcher
       rootapp
-      g3m
       metrolist-kmp-flake
-      horizon-launcher
       onlyoffice-desktopeditors
       element-desktop
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.mocktail.packages.x86_64-linux.default
       seahorse
+      epic-games-launcher
     ];
   };
 
   # Allow packages that are not free
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.problems.handlers."gtk+".broken = "ignore";
   nixpkgs.config.permittedInsecurePackages = [
     "ventoy-1.1.18"
   ];
@@ -189,21 +175,27 @@
 
   # List packages installed in system profile. To search, run:
   environment.systemPackages = with pkgs; [
+    pkgs.openrgb-with-all-plugins
+    quickshell
+    opencode-manager
+    bun
     dotnet-sdk_8
     fuse
     git
     nodejs
-    python3
+    python316
     clang-tools
     vesktop
+    discord
     usbutils
     p7zip
     appimage-run
     bazaar
+    warehouse
     rpi-imager
     btop
     starship
-    wine-wayland
+    wineWow64Packages.stagingFull
     proton-vpn
     unzip
     gnome-calculator
@@ -219,10 +211,13 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   hardware.i2c.enable = true;
+
   services.hardware.openrgb = {
     enable = true;
+    motherboard = "amd";
     package = pkgs.openrgb-with-all-plugins;
   };
+
   programs.nix-ld.enable = true;
   systemd.oomd.enable = true;
   programs.appimage = {

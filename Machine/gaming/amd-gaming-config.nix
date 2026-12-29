@@ -3,7 +3,7 @@
   services.wivrn = {
     enable = true;
     openFirewall = true;
-    autoStart = true;
+    autoStart = false;
     steam.importOXRRuntimes = true;
   };
 

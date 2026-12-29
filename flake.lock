@@ -104,26 +104,6 @@
         "type": "github"
       }
     },
-    "g3m": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1794032508,
-        "narHash": "sha256-w1qjzUQ09zjif7HCI6P193J0Udc2CGkocISjPWQmKbM=",
-        "owner": "Matko802",
-        "repo": "g3m-flake",
-        "rev": "938e1c572af9db3b5e564b041537f0f61fd9dbb5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Matko802",
-        "repo": "g3m-flake",
-        "type": "github"
-      }
-    },
     "git-hooks": {
       "inputs": {
         "flake-compat": "flake-compat_2",
@@ -517,7 +497,6 @@
     },
     "root": {
       "inputs": {
-        "g3m": "g3m",
         "helium-flake": "helium-flake",
         "jefetch": "jefetch",
         "lmms-flake": "lmms-flake",
@@ -606,11 +585,11 @@
         "qtengine": "qtengine"
       },
       "locked": {
-        "lastModified": 1798028406,
-        "narHash": "sha256-nx0HvP0KQ4hGx3JoM55H2OH+Kl+e9VEvd3euJzY3Jsw=",
+        "lastModified": 1798550984,
+        "narHash": "sha256-UVE2bhcoMunL0IhMh0BDzQ9UvE5tQJ65JZ/r4S45h3M=",
         "owner": "Matko802",
         "repo": "sharkshell",
-        "rev": "131008c8a561d13137bb6b2e1a33e97c2d39164d",
+        "rev": "7987565d76f27dc41339e145cda31d26d49d6bfd",
         "type": "github"
       },
       "original": {
@@ -626,11 +605,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798018786,
-        "narHash": "sha256-HLzI3qxwUB6XUSB7shbeK4ZGFNVO1DpgKv+tRcQZRHM=",
+        "lastModified": 1798120514,
+        "narHash": "sha256-VtpuInUpRp78tPdc0tIRm7pQmDrOmYRTNyMLMGgQoms=",
         "owner": "Matko802",
         "repo": "sharkvis",
-        "rev": "b5dc06ba13ea2283ae9da942c27f8988a558ca05",
+        "rev": "8506aa18e462ad801d1466ae2af8a6a9b9d7b614",
         "type": "github"
       },
       "original": {
