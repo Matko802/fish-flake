@@ -207,40 +207,6 @@
         "type": "github"
       }
     },
-    "lynx-share": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797057359,
-        "narHash": "sha256-JvNsBMopNrE6fuG+Xc/IIN9tP0c0/rzwRw8CnV6QFss=",
-        "path": "/mnt/ssd/My-Files/Projects/linux stuff/lynx-share-flake",
-        "type": "path"
-      },
-      "original": {
-        "path": "/mnt/ssd/My-Files/Projects/linux stuff/lynx-share-flake",
-        "type": "path"
-      }
-    },
-    "mchose-hub": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795795416,
-        "narHash": "sha256-SoEI21WW9BBBJCfUsm1ykxuf0MYmit4cMllLDjgU0NE=",
-        "path": "/mnt/ssd/My-Files/Projects/linux stuff/mchosehub-flake",
-        "type": "path"
-      },
-      "original": {
-        "path": "/mnt/ssd/My-Files/Projects/linux stuff/mchosehub-flake",
-        "type": "path"
-      }
-    },
     "metrolist-kmp-flake": {
       "inputs": {
         "nightly-sources": "nightly-sources",
@@ -500,8 +466,6 @@
         "helium-flake": "helium-flake",
         "jefetch": "jefetch",
         "lmms-flake": "lmms-flake",
-        "lynx-share": "lynx-share",
-        "mchose-hub": "mchose-hub",
         "metrolist-kmp-flake": "metrolist-kmp-flake",
         "mocktail": "mocktail",
         "nix-cachyos-kernel": "nix-cachyos-kernel",

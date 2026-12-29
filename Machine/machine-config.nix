@@ -17,7 +17,6 @@
     ./virtualization/kvm/kvm-config.nix
     ./gpu-screen-recorder/gsr-config.nix
     ./gaming/amd-gaming-config.nix
-    ./mchose/mchose-config.nix
     ./udev/udev-config.nix
     ./ollama/ollama-config.nix
   ];

@@ -51,14 +51,6 @@
       url = "github:Daaboulex/proton-cachyos-nix";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    mchose-hub = {
-      url = "path:/mnt/ssd/My-Files/Projects/linux%20stuff/mchosehub-flake";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-    lynx-share = {
-      url = "path:/mnt/ssd/My-Files/Projects/linux%20stuff/lynx-share-flake";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     opencode-manager = {
       url = "github:Matko802/opencode-manager";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -88,8 +80,6 @@
       rootapp,
       jefetch,
       proton-cachyos,
-      mchose-hub,
-      lynx-share,
       opencode-manager,
       metrolist-kmp-flake,
       nix-cachyos-kernel,
@@ -106,7 +96,6 @@
       jefetchOverlay = jefetch.overlays.default;
       protonCachyosOverlay = proton-cachyos.overlays.default;
       metrolistKmpFlakeOverlay = metrolist-kmp-flake.overlays.default;
-      lynxShareOverlay = lynx-share.overlays.default;
       opencodeManagerOverlay = opencode-manager.overlays.default;
 
       sharedModules = [
@@ -140,7 +129,6 @@
               jefetchOverlay
               protonCachyosOverlay
               metrolistKmpFlakeOverlay
-              lynxShareOverlay
               opencodeManagerOverlay
               nix-cachyos-kernel.overlays.pinned
             ];
