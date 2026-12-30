@@ -40,6 +40,10 @@
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
   security.pam.services.login.enableGnomeKeyring = true;
+  programs.localsend = {
+    enable = true;
+    openFirewall = true; # opens TCP/UDP 53317
+  };
 
   services.flatpak.enable = true;
 
@@ -159,7 +163,6 @@
       inputs.mocktail.packages.x86_64-linux.default
       seahorse
       epic-games-launcher
-      localsend
     ];
   };
 
