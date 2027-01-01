@@ -18,6 +18,7 @@ input {
     }
     touchpad {
         tap
+        click-method "button-areas"ľ
         natural-scroll
         accel-profile "flat"
         accel-speed 0.2
@@ -30,7 +31,7 @@ input {
 }
 
 output "eDP-1" {
-    scale 1.0
+    scale 1.2
 }
 
 layout {

@@ -16,7 +16,6 @@
     ./gpu-screen-recorder/gsr-config.nix
     ./gaming/amd-gaming-config.nix
     ./udev/udev-config.nix
-    ./ollama/ollama-config.nix
   ];
 
   networking.hostName = "fishy";
@@ -211,6 +210,7 @@
     ventoy
     kitty
     zed-editor
+    snapshot
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
