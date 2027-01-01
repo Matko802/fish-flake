@@ -18,7 +18,7 @@ input {
     }
     touchpad {
         tap
-        click-method "button-areas"ľ
+        click-method "button-areas"
         natural-scroll
         accel-profile "flat"
         accel-speed 0.2
